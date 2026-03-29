@@ -1,0 +1,43 @@
+# 🔐 Environment variables (VERY IMPORTANT)
+.env
+
+# 🐍 Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 📦 Virtual environments
+venv/
+env/
+.venv/
+
+# 📊 Output files (generated resumes)
+output/
+
+# 📝 Logs
+logs/
+
+# 🧾 OS files
+.DS_Store
+Thumbs.db
+
+# 🧠 IDE/editor settings
+.vscode/
+.idea/
+
+# 📁 Temporary files
+*.tmp
+*.temp
+
+# 📦 Python packaging
+build/
+dist/
+*.egg-info/
+
+# 📄 Jupyter Notebook checkpoints (if any)
+.ipynb_checkpoints/
+
+# 🔑 Credentials / API keys (extra safety)
+*.pem
+*.key
